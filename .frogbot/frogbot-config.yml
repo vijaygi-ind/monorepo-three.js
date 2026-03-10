@@ -1,0 +1,13 @@
+- params:
+    git:
+      repoName: monorepo-three.js
+      branches:
+        - dev
+    scan:
+      emailReceivers:
+        - vijaygi@jfrog.com
+      projects:
+        - workingDirs:
+            - action
+        - workingDirs:
+            - .
